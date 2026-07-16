@@ -1,5 +1,4 @@
-![Logo for dark mode](https://raw.githubusercontent.com/vims-edu/.github/refs/heads/main/profile/VIMS-BATTEN-LOGO_White.png)
-![Logo for light mode](https://raw.githubusercontent.com/vims-edu/.github/refs/heads/main/profile/VIMS-BATTEN-LOGO.png#gh-light-mode-only)
+![Logo](https://raw.githubusercontent.com/vims-edu/.github/refs/heads/main/profile/VIMS-BATTEN-LOGO.png)
 
 # Introduction to GitHub
 
