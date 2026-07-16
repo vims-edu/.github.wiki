@@ -1,3 +1,6 @@
+![Logo for dark mode](VIMS-BATTEN-LOGO_White.png#gh-dark-mode-only)
+![Logo for light mode](VIMS-BATTEN-LOGO.png#gh-light-mode-only)
+
 # Introduction to GitHub
 
 # Purpose of this Guide
