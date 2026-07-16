@@ -4,10 +4,10 @@
 
 # Purpose of this Guide
 
-The purpose of this guide is to give an introductory overview of GitHub as a solution for VIMS researchers, students and faculty. This guide provides a basic overview of the benefits of GitHub, how to get started, and links to detailed documentation for more advanced concepts.
+The purpose of this guide is to give an introductory overview of GitHub as a solution for William & Mary's VIMS & Batten School researchers, students and faculty. This guide provides a basic overview of the benefits of GitHub, how to get started, and links to detailed documentation for more advanced concepts.
 
 ## What is GitHub?  
-GitHub stands as a cornerstone in the world of software development, yet its utility extends far beyond. For the new users at VIMS, imagine a digital lab notebook that not only meticulously records every change made to your research code and data but also enables seamless collaboration with colleagues across the globe. GitHub is this and much more—it's a powerful platform for hosting code, managing projects, and fostering collaboration among researchers and developers alike. Built on Git, the most widely used version control system, GitHub provides an interface that makes tracking changes, reviewing code, and contributing to projects both efficient and straightforward.
+GitHub stands as a cornerstone in the world of software development, yet its utility extends far beyond. For the new users at VIMS & Batten School, imagine a digital lab notebook that not only meticulously records every change made to your research code and data but also enables seamless collaboration with colleagues across the globe. GitHub is this and much more—it's a powerful platform for hosting code, managing projects, and fostering collaboration among researchers and developers alike. Built on Git, the most widely used version control system, GitHub provides an interface that makes tracking changes, reviewing code, and contributing to projects both efficient and straightforward.
 
 ## Benefits of Github  
 GitHub is not just a platform for software developers; it is a hub for hosting code, managing projects and facilitating collaboration across diverse fields and organizations. At its core, GitHub operates on Git, which is the most popular version control system that allows users to track, record and manage changes to code or project files over time.
